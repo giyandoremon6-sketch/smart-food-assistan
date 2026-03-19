@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Smart Leftover Food Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero" id="home">
+
+<div class="overlay">
+
+<h1>Smart Leftover Food Assistant</h1>
+
+<p>Reduce food waste and manage leftover food smartly</p>
+
+<button class="scan-btn" onclick="scrollToInventory()">Scan My Fridge</button>
+
+</div>
+
+</header>
+
+
+<section class="form-section">
+
+<h2>Add Leftover Food</h2>
+
+<input type="text" id="food" placeholder="Food name">
+
+<input type="text" id="qty" placeholder="Quantity">
+
+<select id="time">
+<option value="">Select expiry time</option>
+<option>2 hours</option>
+<option>4 hours</option>
+<option>6 hours</option>
+<option>8 hours</option>
+<option>15 hours</option>
+<option>1 day</option>
+<option>2 day</option>
+<option>3 day</option>
+</select>
+
+<button onclick="addFood()">Add Food</button>
+
+</section>
+
+<section class="inventory">
+
+<h2>My Fridge Inventory</h2>
+
+<input type="text" id="fridgeItem" placeholder="Enter item from fridge">
+
+<button onclick="addToInventory()">Add Item</button>
+
+<ul id="inventoryList"></ul>
+
+</section>
+
+
+<section class="display-section">
+
+<h2>Available Food</h2>
+
+<ul id="foodList"></ul>
+
+</section>
+
+
+<section class="recipe">
+
+<h2>Recipe Ideas from Leftover Food</h2>
+
+<div class="recipe-container">
+
+<div class="recipe-card">
+<h3>Leftover Rice</h3>
+<ul>
+<li>Fried Rice</li>
+<li>Lemon Rice</li>
+<li>Rice Cutlet</li>
+<li>Rice Pakora</li>
+</ul>
+</div>
+
+<div class="recipe-card">
+<h3>Leftover Roti</h3>
+<ul>
+<li>Roti Pizza</li>
+<li>Roti Noodles</li>
+<li>Roti Chips</li>
+</ul>
+</div>
+
+<div class="recipe-card">
+<h3>Leftover Dal</h3>
+<ul>
+<li>Dal Paratha</li>
+<li>Dal Pakora</li>
+<li>Dal Khichdi</li>
+</ul>
+</div>
+
+<div class="recipe-card">
+<h3>Leftover Vegetables</h3>
+<ul>
+<li>Veg Sandwich</li>
+<li>Veg Cutlet</li>
+<li>Stuffed Paratha</li>
+</ul>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="food-finder">
+
+<h2>Smart Food Info Finder</h2>
+
+<input type="text" id="productName" placeholder="Enter product name">
+
+<button onclick="findFood()">Search</button>
+
+<h3 id="marketPrice"></h3>
+
+<div id="recipeResult" class="recipe-container"></div>
+
+</section>
+
+
+<section class="fruits">
+
+<h2>Fruit Freshness Guide</h2>
+
+<div class="fruit-container">
+
+<div class="fruit-card">
+<h3>🍎 Apple</h3>
+<p>Stays fresh for about 1–2 weeks in refrigerator.</p>
+</div>
+
+<div class="fruit-card">
+<h3>🍌 Banana</h3>
+<p>Best consumed within 3–5 days.</p>
+</div>
+
+<div class="fruit-card">
+<h3>🍊 Orange</h3>
+<p>Stays fresh for about 1 week.</p>
+</div>
+
+<div class="fruit-card">
+<h3>🍇 Grapes</h3>
+<p>Stays fresh for about 5–7 days in fridge.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="nutrition">
+
+<h2>Nutrition Calculator</h2>
+
+<select id="foodItem">
+
+<option value="select item">select item</option>
+<option value="rice">Rice</option>
+<option value="banana">Banana</option>
+<option value="apple">Apple</option>
+<option value="potato">Potato</option>
+<option value="dal">Dal (Lentils)</option>
+<option value="paneer">Paneer</option>
+<option value="soyabean">Soyabean</option>
+<option value="milk">Milk</option>
+<option value="egg">Egg</option>
+
+</select>
+
+<button onclick="showNutrition()">Check Nutrition</button>
+
+<img id="foodimage" width="200">
+<div id="nutritionResult"></div>
+
+
+<canvas id="nutritionChart" width="400" height="200"></canvas>
+
+</section>
+
+<section class="restaurant-finder">
+
+<h2>Find Restaurants Near You</h2>
+
+<img src="https://cdn-icons-png.flaticon.com/512/684/684908.png"
+class="restaurant-logo"
+onclick="findRestaurants()">
+
+<p id="locationStatus"></p>
+
+</section>
+
+
+<footer>
+    <p>created by - ritik,om,narendra,prabhat</p>
+<p>Mini Project - Smart Leftover Food Assistant</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
